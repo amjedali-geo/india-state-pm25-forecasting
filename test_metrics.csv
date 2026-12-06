@@ -1,0 +1,6 @@
+model,RMSE,MAE,RMSE_excl_2020,RMSE_vs_persistence_pct
+Persistence,4.46,3.41,4.49,0.0
+3-year mean,4.26,3.09,3.87,-4.6
+Linear trend (5 y),5.15,3.74,5.23,15.5
+Ridge (lags),5.98,4.63,5.53,34.02
+LSTM (5-seed mean),5.58,4.24,5.25,25.03
